@@ -6,7 +6,7 @@ function Dashboard({ username }) {
     <div className="dashboard-container">
       <h1 className="dashboard-heading">Welcome, {username}!</h1>
       <p className="dashboard-text">
-        You have successfully logged in. This is your dashboard page.
+        You have successfully logged in. This is your Login page...
       </p>
       <div className="dashboard-box">
         <h3>Your Profile Summary</h3>
