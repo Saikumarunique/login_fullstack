@@ -1,0 +1,96 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Ensures the full viewport height is used */
+}
+
+/* Login Component Styles */
+.login-container {
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  width: 500px;
+  height: 380px;
+}
+
+.heading {
+  color: #0058b3;
+  font-family: sans-serif;
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.login-input {
+  margin-bottom: 10px;
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-label {
+  font-size: 14px;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block; /* Ensures label is on its own line above the input */
+}
+
+.login-button {
+  padding: 10px 20px;
+  background-color: #0070ff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background-color: #0058b3;
+}
+
+.login-error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Dashboard Component Styles */
+.dashboard-container {
+  text-align: center;
+}
+
+.dashboard-heading {
+  font-size: 28px;
+  color: #0058b3;
+}
+
+.dashboard-text {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.dashboard-box {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+}
