@@ -52,4 +52,9 @@ UNLOCK TABLES;
 
 -- Dump completed on 2025-11-23 10:06:07
 USE userlogin;
+INSERT INTO user (username, password, salary) 
+VALUES ('Sai', 'Sai123', 90000);
+
 SELECT * FROM user;
+
+
